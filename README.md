@@ -1,7 +1,7 @@
 <div align="center">
   <img
-   
- src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=260&section=header&text=Hi%20👋,%20I'm%20Christiano%20Kabanga&fontSize=40&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=55"
+    src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:141E30,100:243B55&text=Hello,%20I'm%20Christiano%20Kabanga%20👋&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Computer%20Science%20Student%20|%20Aspiring%20Software%20Developer&descSize=18&descAlignY=58&animation=fadeIn"
+    alt="GitHub Banner"
     width="100%"
   />
 </div>
