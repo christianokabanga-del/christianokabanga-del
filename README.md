@@ -1,12 +1,9 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:141E30,100:243B55&text=Hello,%20I'm%20Christiano%20Kabanga%20👋&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Computer%20Science%20Student%20|%20Aspiring%20Software%20Developer&descSize=18&descAlignY=58&animation=fadeIn"
-    alt="GitHub Banner"
+    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=260&section=header&text=Hi%20👋,%20I'm%20Christiano%20Kabanga&fontSize=40&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=55"
     width="100%"
   />
 </div>
-     
-  
 
 <h4 align="center">
   { Web Developer } • { Machine Learning Enthusiast } • { Software Developer } • { Full-Stack Developer }
@@ -117,7 +114,7 @@ public class DeveloperProfile {
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,c,js,html,css,react,nodejs,git,github,vscode,figma,mysql&theme=dark" />
-</p> 
+</p>
 
 <h3>💻 Programming Languages</h3>
 <p>
@@ -132,6 +129,7 @@ public class DeveloperProfile {
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 </p>
+
 <h3>🧰 Tools & Platforms</h3>
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
@@ -141,7 +139,68 @@ public class DeveloperProfile {
 
 <hr/>
 
-<h2 id="profile-analytics">📊 Profile Analytics</h2>
+<h2 id="python-setup">🐍 Python Setup Guide</h2>
+
+<p>A quick reference for getting a Python environment running, from interpreter install to your first lines of code.</p>
+
+<h3>1️⃣ Installing the Python Interpreter</h3>
+<ul>
+  <li>Visit the official <a href="https://www.python.org/downloads/">Python downloads page</a> and grab the latest version</li>
+  <li>Run the installer — on Windows, check <b>"Add Python to PATH"</b> before installing</li>
+  <li>Customize the install if needed, then complete setup</li>
+  <li>Verify it worked by opening a terminal and running <code>python --version</code></li>
+</ul>
+
+<h3>2️⃣ Using the Python REPL</h3>
+<ul>
+  <li>Open a terminal/command prompt and type <code>python</code> to launch the REPL (Read-Eval-Print Loop)</li>
+  <li>Run code line-by-line: declare variables, define functions, test snippets instantly</li>
+  <li>Use <code>help()</code> inside the REPL to pull up documentation for modules and functions</li>
+</ul>
+
+<h3>3️⃣ Choosing a Python Distribution</h3>
+<table>
+  <tr>
+    <th align="left">Distribution</th>
+    <th align="left">Best for</th>
+  </tr>
+  <tr>
+    <td><b>Standard CPython</b></td>
+    <td>Lightweight, default installs, general-purpose development</td>
+  </tr>
+  <tr>
+    <td><b>Anaconda</b></td>
+    <td>Data science & ML — bundles Python, the Conda package manager, and key libraries</td>
+  </tr>
+  <tr>
+    <td><b>Miniconda</b></td>
+    <td>A leaner alternative to Anaconda — Conda without the full library bundle</td>
+  </tr>
+  <tr>
+    <td><b>WinPython</b></td>
+    <td>Portable, no-install-needed Python for Windows</td>
+  </tr>
+</table>
+
+<h3>4️⃣ Picking an IDE</h3>
+<p>
+  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+</p>
+<ul>
+  <li><b>PyCharm</b> — feature-rich, Python-first IDE with strong debugging and refactoring tools</li>
+  <li><b>VS Code</b> — lightweight, highly extensible, great for polyglot projects</li>
+</ul>
+
+<h3>5️⃣ Coding in the Browser (No Install Needed)</h3>
+<ul>
+  <li><b>Google Colab</b> — <a href="https://colab.research.google.com">colab.research.google.com</a>, sign in with a Google account and start writing Python instantly, great for ML experiments</li>
+  <li><b>Jupyter Notebook</b> — <a href="https://jupyter.org">jupyter.org</a>, try it online with zero setup, or run it locally for notebook-style coding</li>
+</ul>
+
+<p><em>💡 Takeaway: there's no single "correct" setup — work directly with the interpreter, lean on an IDE for bigger projects, or use a browser platform for quick experiments. Pick what fits the task.</em></p>
+
+<hr/>
 
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=christianokabanga-del&show_icons=true&theme=tokyonight" width="48%"/>
@@ -161,7 +220,7 @@ public class DeveloperProfile {
 </p>
 
 <h3 align="center">🐍 Contribution Snake</h3>
- 
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/christianokabanga-del/christianokabanga-del/output/github-contribution-grid-snake-dark.svg" width="80%"/>
 </p>
@@ -274,8 +333,6 @@ jobs:
   </tr>
 </table>
 
-
-
 <p align="center">
   📁 See all repositories on <a href="https://github.com/christianokabanga-del">my GitHub profile</a>.
 </p>
@@ -329,6 +386,7 @@ jobs:
 <p align="center">
   <a href="#about-me">About Me</a> •
   <a href="#tech-ecosystems">Tech Ecosystems</a> •
+  <a href="#python-setup">Python Setup Guide</a> •
   <a href="#profile-analytics">Analytics</a> •
   <a href="#cv">CV</a> •
   <a href="#roadmap">Roadmap</a> •
