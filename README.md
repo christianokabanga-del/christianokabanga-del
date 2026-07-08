@@ -219,57 +219,7 @@ public class DeveloperProfile {
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=christianokabanga-del&theme=tokyo-night"/>
 </p>
 
-<h3 align="center">🐍 Contribution Snake</h3>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/christianokabanga-del/christianokabanga-del/output/github-contribution-grid-snake-dark.svg" width="80%"/>
-</p>
-
-<details>
-<summary><b>⚙️ Snake setup (one-time, click to expand)</b></summary>
-<br/>
-
-The snake animation above won't render until you generate it for your repo. Steps:
-
-1. In your profile repo, go to **Settings → Secrets and variables → Actions** — no extra secrets needed, the default token works.
-2. Create `.github/workflows/snake.yml` with:
-
-```yaml
-name: Generate Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: christianokabanga-del
-          outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ "{{ secrets.GITHUB_TOKEN }}" }}
-```
-
-3. Commit, push, and run the workflow once manually (Actions tab → Generate Snake → Run workflow).
-4. After it runs, the image URL above will work automatically.
-
-</details>
-
-<hr/>
 
 <h2 id="quotes">💡 Random Quotes by Famous People</h2>
 
