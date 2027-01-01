@@ -102,7 +102,7 @@
   </tr>
   <tr>
     <td>🔨 <b>Building</b></td>
-    <td>Deployed web apps — TickTock, a React Stories clone, my portfolio site, and the full-stack ChatBot.Me (see <a href="#projects">Featured Projects</a>)</td>
+    <td>Deployed apps — Akiba (money tracker), Snappy (Go framework), TickTock, a React Stories clone, my portfolio site, and the full-stack ChatBot.Me (see <a href="#projects">Featured Projects</a>)</td>
   </tr>
   <tr>
     <td>🌱 <b>Learning</b></td>
@@ -203,6 +203,24 @@
       <p><a href="https://christianokabanga-del.github.io/Web_Demo2/"><b>Live portfolio ↗</b></a> • <a href="https://github.com/christianokabanga-del/Web_Demo2"><b>Source ↗</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><img src="assets/project-akiba.svg" alt="Animated preview of Akiba showing balance, income and expense bars, and a spending trend" width="100%"/></p>
+      <h3>💰 Akiba — Money Tracker</h3>
+      <p><sub><code>christianokabanga-del/Akiba</code></sub></p>
+      <p>A smart all-in-one money tracker for M-Pesa, cash, and bank accounts — income, expenses, transfers, category budgets, and offline AI insights that spot spending patterns.</p>
+      <p><sub>TypeScript • React • Express • Docker • Vercel / Render</sub></p>
+      <p><a href="https://github.com/christianokabanga-del/Akiba"><b>Source code ↗</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><img src="assets/project-snappy.svg" alt="Animated preview of Snappy showing a desktop-style app window with sidebar, powered by a Go backend" width="100%"/></p>
+      <h3>⚡ Snappy</h3>
+      <p><sub><code>christianokabanga-del/Snappy</code></sub></p>
+      <p>A small Go framework for desktop-style apps with a web UI — define your app once in Go, serve a web interface from the same binary, on Linux, macOS, and Windows.</p>
+      <p><sub>Go • Web UI • One binary, every platform</sub></p>
+      <p><a href="https://snappy-gules.vercel.app"><b>Live demo ↗</b></a> • <a href="https://github.com/christianokabanga-del/Snappy"><b>Source ↗</b></a></p>
+    </td>
+  </tr>
 </table>
 
 <h3>🔗 Also on my GitHub</h3>
@@ -219,8 +237,33 @@
     <td><a href="https://github.com/christianokabanga-del/Web_Demo1">Source</a></td>
   </tr>
   <tr>
+    <td><b>react-IGstories-clone</b></td>
+    <td>Alternate Stories-clone repository (README only — the working app is featured above).</td>
+    <td><a href="https://github.com/christianokabanga-del/react-IGstories-clone">Source</a></td>
+  </tr>
+  <tr>
+    <td><b>chat-app-react-nodejs</b></td>
+    <td>A MERN-stack chat app learning project (fork).</td>
+    <td><a href="https://github.com/christianokabanga-del/chat-app-react-nodejs">Source</a></td>
+  </tr>
+  <tr>
+    <td><b>memU</b></td>
+    <td>Memory layer for always-on AI agents (fork).</td>
+    <td><a href="https://github.com/christianokabanga-del/memU">Source</a></td>
+  </tr>
+  <tr>
+    <td><b>Desktop</b></td>
+    <td>Empty repository — reserved for a future project.</td>
+    <td><a href="https://github.com/christianokabanga-del/Desktop">Source</a></td>
+  </tr>
+  <tr>
+    <td><b>WebDemo</b></td>
+    <td>Empty repository — reserved for a future project.</td>
+    <td><a href="https://github.com/christianokabanga-del/WebDemo">Source</a></td>
+  </tr>
+  <tr>
     <td><b>christianokabanga-del</b></td>
-    <td>This very profile — README, animated assets, and the contribution-snake workflow.</td>
+    <td>This very profile — README and animated assets.</td>
     <td><a href="https://github.com/christianokabanga-del/christianokabanga-del">Source</a></td>
   </tr>
 </table>
@@ -253,14 +296,6 @@
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=christianokabanga-del&amp;theme=tokyo-night" alt="GitHub contribution activity graph for christianokabanga-del over the last year" width="100%"/>
-</p>
-
-<p align="center">
-  <strong>🐍 Contribution Snake</strong><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christianokabanga-del/christianokabanga-del/output/github-contribution-grid-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/christianokabanga-del/christianokabanga-del/output/github-contribution-grid-snake.svg" alt="Animated snake eating Christiano Kabanga's GitHub contributions"/>
-  </picture>
 </p>
 
 <hr/>

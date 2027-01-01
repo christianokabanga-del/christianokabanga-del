@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="Snappy preview showing a desktop-style app window with a sidebar and Go backend">
+  <title>Snappy preview</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#083344"/><stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="300" fill="url(#bg)"/>
+  <rect x="70" y="40" width="500" height="220" rx="16" fill="#111827" stroke="#1f2937"/>
+  <rect x="70" y="40" width="500" height="38" rx="16" fill="#1f2937"/>
+  <rect x="70" y="62" width="500" height="16" fill="#1f2937"/>
+  <circle cx="98" cy="59" r="6" fill="#f87171"/><circle cx="120" cy="59" r="6" fill="#fbbf24"/><circle cx="142" cy="59" r="6" fill="#34d399"/>
+  <text x="320" y="65" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#e5e7eb">Snappy Demo</text>
+
+  <rect x="70" y="78" width="130" height="182" fill="#0b1220"/>
+  <rect x="88" y="100" width="94" height="26" rx="8" fill="#0e7490"/>
+  <rect x="88" y="136" width="94" height="26" rx="8" fill="#1f2937"/>
+  <rect x="88" y="172" width="94" height="26" rx="8" fill="#1f2937"/>
+  <text x="135" y="118" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Home</text>
+  <text x="135" y="153" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#9ca3af">Settings</text>
+  <text x="135" y="189" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#9ca3af">API</text>
+
+  <text x="228" y="122" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#f9fafb">Welcome to Snappy</text>
+  <rect x="228" y="140" width="300" height="11" rx="5" fill="#4b5563"/>
+  <rect x="228" y="160" width="260" height="11" rx="5" fill="#4b5563"/>
+  <rect x="228" y="188" width="112" height="30" rx="9" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0.75;1" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="284" y="208" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#052e16">Go backend</text>
+  <rect x="352" y="188" width="112" height="30" rx="9" fill="#1f2937"/>
+  <text x="408" y="208" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#9ca3af">Web UI</text>
+</svg>

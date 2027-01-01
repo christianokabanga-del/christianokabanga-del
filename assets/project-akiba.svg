@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="Money Tracker app preview with balance, income and expense bars, and a spending trend line">
+  <title>Money Tracker preview</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#064e3b"/><stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="300" fill="url(#bg)"/>
+  <rect x="64" y="42" width="512" height="216" rx="18" fill="#111827" stroke="#1f2937"/>
+  <text x="94" y="84" font-family="'Segoe UI', Arial, sans-serif" font-size="23" font-weight="700" fill="#f9fafb">Akiba — Money Tracker</text>
+  <rect x="414" y="62" width="132" height="30" rx="15" fill="#065f46"/>
+  <text x="480" y="83" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#a7f3d0">+$2,450.80</text>
+
+  <polyline points="100,150 180,138 260,158 340,126 420,140 500,112" fill="none" stroke="#22c55e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
+    <animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.6;1" dur="6s" repeatCount="indefinite"/>
+  </polyline>
+
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="104" y="196" width="46" height="34" rx="7" fill="#22c55e"><animate attributeName="height" values="20;34;34" keyTimes="0;0.4;1" dur="6s" repeatCount="indefinite"/></rect>
+    <rect x="196" y="186" width="46" height="44" rx="7" fill="#22c55e"><animate attributeName="height" values="26;44;44" keyTimes="0;0.4;1" dur="6s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="y" values="204;186;186" keyTimes="0;0.4;1" dur="6s" begin="0.3s" repeatCount="indefinite"/></rect>
+    <rect x="288" y="176" width="46" height="54" rx="7" fill="#f43f5e"><animate attributeName="height" values="30;54;54" keyTimes="0;0.4;1" dur="6s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="y" values="200;176;176" keyTimes="0;0.4;1" dur="6s" begin="0.6s" repeatCount="indefinite"/></rect>
+    <rect x="380" y="190" width="46" height="40" rx="7" fill="#22c55e"><animate attributeName="height" values="24;40;40" keyTimes="0;0.4;1" dur="6s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="y" values="206;190;190" keyTimes="0;0.4;1" dur="6s" begin="0.9s" repeatCount="indefinite"/></rect>
+    <rect x="472" y="170" width="46" height="60" rx="7" fill="#22c55e"><animate attributeName="height" values="34;60;60" keyTimes="0;0.4;1" dur="6s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="196;170;170" keyTimes="0;0.4;1" dur="6s" begin="1.2s" repeatCount="indefinite"/></rect>
+    <text x="127" y="248" text-anchor="middle" font-size="12" fill="#9ca3af">Income</text>
+    <text x="311" y="248" text-anchor="middle" font-size="12" fill="#9ca3af">Expenses</text>
+    <text x="495" y="248" text-anchor="middle" font-size="12" fill="#9ca3af">Savings</text>
+  </g>
+</svg>
