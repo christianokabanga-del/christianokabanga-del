@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 70" width="1000" height="70" role="img" aria-label="" aria-hidden="true">
+  <path fill="#0ea5e9" opacity="0.35" d="M-40 34 C140 12 300 56 460 34 C620 12 780 56 1040 30 L1040 70 L-40 70 Z">
+    <animateTransform attributeName="transform" type="translate" values="-20 0;20 0;-20 0" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <path fill="#16a34a" opacity="0.45" d="M-40 46 C160 26 320 64 480 44 C640 24 800 62 1040 42 L1040 70 L-40 70 Z">
+    <animateTransform attributeName="transform" type="translate" values="18 0;-18 0;18 0" dur="7s" repeatCount="indefinite"/>
+  </path>
+</svg>
