@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="Developer dashboard showing current focus areas: frontend and UI, backend and APIs, cloud and DevOps, AI and machine learning">
+  <title>Developer Dashboard — current focus areas</title>
+  <rect x="2" y="2" width="956" height="316" rx="18" fill="#0d1117" stroke="#30363d"/>
+  <text x="40" y="50" font-family="'Segoe UI', Arial, sans-serif" font-size="27" font-weight="700" fill="#f0f6fc">Developer Dashboard</text>
+  <text x="40" y="78" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#8b949e">where my focus is right now</text>
+
+  <rect x="40" y="98" width="500" height="186" rx="14" fill="#161b22"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="66" y="132" font-size="15" font-weight="600" fill="#e6edf3">Frontend &amp; UI</text>
+    <rect x="66" y="142" width="300" height="13" rx="6" fill="#21262d"/>
+    <rect x="66" y="142" width="264" height="13" rx="6" fill="#22c55e"><animate attributeName="width" values="0;264;264" keyTimes="0;0.22;1" dur="9s" repeatCount="indefinite"/></rect>
+    <text x="382" y="154" font-size="14" fill="#22c55e">building</text>
+
+    <text x="66" y="182" font-size="15" font-weight="600" fill="#e6edf3">Backend &amp; APIs</text>
+    <rect x="66" y="192" width="300" height="13" rx="6" fill="#21262d"/>
+    <rect x="66" y="192" width="204" height="13" rx="6" fill="#0ea5e9"><animate attributeName="width" values="0;204;204" keyTimes="0;0.22;1" dur="9s" begin="0.4s" repeatCount="indefinite"/></rect>
+    <text x="382" y="204" font-size="14" fill="#0ea5e9">learning</text>
+
+    <text x="66" y="232" font-size="15" font-weight="600" fill="#e6edf3">Cloud &amp; DevOps</text>
+    <rect x="66" y="242" width="300" height="13" rx="6" fill="#21262d"/>
+    <rect x="66" y="242" width="180" height="13" rx="6" fill="#8b5cf6"><animate attributeName="width" values="0;180;180" keyTimes="0;0.22;1" dur="9s" begin="0.8s" repeatCount="indefinite"/></rect>
+    <text x="382" y="254" font-size="14" fill="#8b5cf6">exploring</text>
+  </g>
+
+  <rect x="566" y="98" width="354" height="186" rx="14" fill="#161b22"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <circle cx="596" cy="132" r="6" fill="#22c55e"/>
+    <text x="616" y="137" font-size="13" fill="#8b949e">STATUS</text>
+    <text x="616" y="161" font-size="17" font-weight="600" fill="#f0f6fc">Open to internships</text>
+
+    <circle cx="596" cy="188" r="6" fill="#0ea5e9"/>
+    <text x="616" y="193" font-size="13" fill="#8b949e">BASE</text>
+    <text x="616" y="217" font-size="17" font-weight="600" fill="#f0f6fc">Kenya → Remote worldwide</text>
+
+    <circle cx="596" cy="244" r="6" fill="#f59e0b"/>
+    <text x="616" y="249" font-size="13" fill="#8b949e">CURRENTLY</text>
+    <text x="616" y="273" font-size="17" font-weight="600" fill="#f0f6fc">Backend • Cloud • ML basics</text>
+  </g>
+</svg>

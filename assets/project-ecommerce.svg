@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="E-commerce website preview with a product grid and shopping cart">
+  <title>E-Commerce Website preview</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="300" fill="url(#bg)"/>
+  <rect x="56" y="38" width="528" height="224" rx="16" fill="#111827" stroke="#1f2937"/>
+  <circle cx="84" cy="64" r="6" fill="#f87171"/><circle cx="106" cy="64" r="6" fill="#fbbf24"/><circle cx="128" cy="64" r="6" fill="#34d399"/>
+  <rect x="152" y="52" width="180" height="24" rx="12" fill="#1f2937"/>
+  <text x="242" y="69" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#9ca3af">shop.local</text>
+  <circle cx="536" cy="64" r="17" fill="#f59e0b">
+    <animate attributeName="r" values="17;19;17" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="536" y="70" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#111827">3</text>
+
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="84" y="96" width="140" height="142" rx="12" fill="#1f2937"/>
+    <rect x="98" y="110" width="112" height="64" rx="8" fill="#22c55e"/>
+    <text x="154" y="200" text-anchor="middle" font-size="13" fill="#e5e7eb">Sneakers</text>
+    <text x="154" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#a78bfa">$59</text>
+
+    <rect x="250" y="96" width="140" height="142" rx="12" fill="#1f2937"/>
+    <rect x="264" y="110" width="112" height="64" rx="8" fill="#0ea5e9"/>
+    <text x="320" y="200" text-anchor="middle" font-size="13" fill="#e5e7eb">Headphones</text>
+    <text x="320" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#a78bfa">$89</text>
+
+    <rect x="416" y="96" width="140" height="142" rx="12" fill="#1f2937"/>
+    <rect x="430" y="110" width="112" height="64" rx="8" fill="#f59e0b"/>
+    <text x="486" y="200" text-anchor="middle" font-size="13" fill="#e5e7eb">Backpack</text>
+    <text x="486" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#a78bfa">$45</text>
+  </g>
+</svg>
