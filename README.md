@@ -1,59 +1,97 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Christiano Kabanga — Computer Science Student and Aspiring Software Developer" width="100%"/>
+  <img src="assets/hero.svg" alt="Christiano Kabanga — Aspiring Full-Stack Developer exploring Cloud and AI" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" alt="Computer Science Student, Aspiring Software Engineer, Web Developer and Machine Learning Enthusiast" width="600"/>
+  <img src="assets/typing.svg" alt="Computer Science Student, Building Full-Stack Web Apps, Exploring Cloud, DevOps and AI, Open to Internships and Collaboration" width="600"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to%20Internships-22C55E?style=for-the-badge" alt="Status: Open to internships"/>&nbsp;
   <img src="https://img.shields.io/badge/Based%20in-Kenya%20%C2%B7%20Remote%20Friendly-0EA5E9?style=for-the-badge" alt="Based in Kenya, working remotely worldwide"/>&nbsp;
-  <img src="https://img.shields.io/badge/Focus-Web%20Development%20%C2%B7%20AI%2FML-8B5CF6?style=for-the-badge" alt="Focus areas: Web Development and AI/ML"/>
+  <img src="https://img.shields.io/badge/Focus-FullStack%20%C2%B7%20Cloud%20%C2%B7%20AI-8B5CF6?style=for-the-badge" alt="Focus areas: Full-Stack development, Cloud and AI"/>
 </p>
 
 <p align="center">
-  I build clean, functional projects to sharpen real-world engineering skills —
-  from interactive web apps to early machine-learning experiments.
-  <br/>
-  <a href="#projects"><b>View my projects ↓</b></a> &nbsp;•&nbsp; <a href="#connect"><b>Connect with me ↓</b></a>
+  <a href="https://github.com/christianokabanga-del?tab=repositories">
+    <img src="https://img.shields.io/badge/Portfolio-View%20my%20work-22C55E?style=for-the-badge" alt="View Christiano Kabanga's portfolio on GitHub"/>
+  </a>&nbsp;
+  <a href="#projects">
+    <img src="https://img.shields.io/badge/Featured%20Projects-See%20below-8B5CF6?style=for-the-badge" alt="Jump to featured projects"/>
+  </a>&nbsp;
+  <a href="mailto:christianokabanga@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Message%20me-0EA5E9?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Christiano Kabanga"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="#about">About</a> •
+  <a href="#skills">Skills</a> •
+  <a href="#projects">Projects</a> •
+  <a href="#profile-analytics">GitHub Stats</a> •
+  <a href="#connect">Connect</a>
 </p>
 
 <hr/>
 
-<h2 id="about">🧑‍💻 About Me</h2>
+<h2 id="about">👋 About Me</h2>
+
+<p>
+  Hey there! I'm <b>Christiano Kabanga</b> — a Computer Science student in Kenya who loves turning
+  ideas into working products. I enjoy the full journey: designing a clean interface, wiring up the
+  logic behind it, and shipping something real people can actually use.
+</p>
 
 <ul>
-  <li>🎓 Computer Science student in Kenya with fundamentals in <b>Python, C, and JavaScript</b></li>
-  <li>💻 I enjoy turning ideas into working, deployed web experiences — see <a href="#projects">my projects</a> below</li>
-  <li>🌱 Currently learning <b>backend development</b> (Node.js, REST APIs, SQL) and <b>machine-learning foundations</b></li>
-  <li>🚀 Actively seeking <b>internships, mentorship, and collaborative projects</b></li>
-  <li>📍 Based in Kenya, working remotely with developers worldwide</li>
+  <li>🎓 <b>Computer Science student</b> with hands-on fundamentals in Python, C, and JavaScript</li>
+  <li>🧑‍💻 <b>Full-stack focused</b> — React frontends today, growing into Node.js APIs and databases</li>
+  <li>☁️ <b>Curious about cloud &amp; DevOps</b> — Docker, CI/CD, and deploying apps the modern way</li>
+  <li>🤖 <b>Excited by AI</b> — learning ML foundations with Python and how AI features make products smarter</li>
+  <li>🚀 <b>Open to internships, mentorship, and collaboration</b> — if you're building something interesting, let's talk!</li>
 </ul>
 
-<h3>🎯 Currently Focusing On</h3>
+<hr/>
+
+<h2 id="bring">🧭 What I Bring to the Table</h2>
 
 <table>
   <tr>
-    <td>🔄</td>
-    <td><b>Backend &amp; APIs</b> — Node.js, REST APIs, and relational databases</td>
+    <td width="50%">
+      <h3>🌐 Full-Stack Development</h3>
+      <p>Responsive, friendly interfaces in React paired with clean APIs and databases — thinking end-to-end, from schema to screen.</p>
+      <p><sub><b>Exploring:</b> Node.js • REST APIs • MySQL</sub></p>
+    </td>
+    <td width="50%">
+      <h3>☁️ Cloud &amp; DevOps</h3>
+      <p>Shipping beyond "works on my machine": Git-powered workflows, automated CI/CD, and deploying apps to the cloud.</p>
+      <p><sub><b>Exploring:</b> Docker • GitHub Actions • AWS basics</sub></p>
+    </td>
   </tr>
   <tr>
-    <td>🔄</td>
-    <td><b>Machine Learning Foundations</b> — Python data tooling and core ML concepts</td>
-  </tr>
-  <tr>
-    <td>🎯</td>
-    <td><b>Next goal</b> — land a first internship and ship a production-grade project</td>
+    <td width="50%">
+      <h3>🤖 AI &amp; Machine Learning</h3>
+      <p>Building ML foundations with Python data tooling, and exploring practical AI features that make everyday products smarter.</p>
+      <p><sub><b>Exploring:</b> ML fundamentals • TensorFlow • applied AI features</sub></p>
+    </td>
+    <td width="50%">
+      <h3>🎨 Product-Minded UI</h3>
+      <p>Clean, accessible, mobile-friendly interfaces — because the best features are the ones people actually enjoy using.</p>
+      <p><sub><b>Toolbox:</b> HTML • CSS • React • VS Code</sub></p>
+    </td>
   </tr>
 </table>
 
 <hr/>
 
-<h2 id="tech">🛠️ Tech Stack</h2>
+<h2 id="skills">🛠️ Tech Stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,c,js,html,css,react,git,github,vscode&amp;theme=dark" alt="Technologies I use: Python, C, JavaScript, HTML, CSS, React, Git, GitHub and VS Code"/>
+</p>
+
+<p align="center">
+  <b>Currently exploring</b><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,mysql,docker,aws,tensorflow&amp;theme=dark" alt="Technologies I am currently exploring: Node.js, MySQL, Docker, AWS and TensorFlow"/>
 </p>
 
 <table>
@@ -70,52 +108,79 @@
     <td>HTML • CSS • React</td>
   </tr>
   <tr>
+    <td><b>Backend &amp; Data</b> 🚧</td>
+    <td>Node.js • REST APIs • MySQL</td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; DevOps</b> 🚧</td>
+    <td>GitHub Actions • Docker • AWS basics</td>
+  </tr>
+  <tr>
+    <td><b>AI &amp; ML</b> 🚧</td>
+    <td>Python ML foundations • TensorFlow</td>
+  </tr>
+  <tr>
     <td><b>Tools</b></td>
     <td>Git • GitHub • VS Code</td>
   </tr>
-  <tr>
-    <td><b>Currently learning</b></td>
-    <td>Node.js • REST APIs • MySQL • ML foundations</td>
-  </tr>
 </table>
 
-<details>
-  <summary>🐍 <b>Python setup quick notes</b> (click to expand)</summary>
-  <br/>
-  <ul>
-    <li><b>Install:</b> download Python from <a href="https://www.python.org/downloads/">python.org</a> — on Windows, tick <b>“Add Python to PATH”</b> (or use the <code>py</code> launcher)</li>
-    <li><b>Verify:</b> run <code>python3 --version</code> on macOS/Linux, or <code>py --version</code> on Windows</li>
-    <li><b>Isolate projects:</b> create a virtual environment with <code>python3 -m venv .venv</code>, then activate it (<code>source .venv/bin/activate</code> on macOS/Linux, <code>.venv\Scripts\activate</code> on Windows) before installing packages with <code>pip</code></li>
-    <li><b>Try snippets fast:</b> run <code>python3</code> for the REPL, use <code>help()</code> inside it, or experiment in the browser with <a href="https://colab.research.google.com">Google Colab</a> / <a href="https://try.jupyter.org">Try Jupyter</a></li>
-    <li><b>IDEs:</b> VS Code for lightweight polyglot work, PyCharm for a Python-first workflow</li>
-  </ul>
-</details>
+<p align="center"><sub>🚧 = currently learning and building with it</sub></p>
 
 <hr/>
 
 <h2 id="projects">📂 Featured Projects</h2>
 
+<p align="center">A few things I love building — practical apps people use every day, with a clean UI on top.</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💸 Money Tracker</h3>
+      <p>A friendly personal-finance app for tracking income, expenses, and spending habits at a glance — clear summaries and trends instead of spreadsheet stress.</p>
+      <p><sub>React • APIs • Database</sub></p>
+      <p><a href="https://github.com/christianokabanga-del?tab=repositories"><b>View on GitHub ↗</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛒 E-Commerce Website</h3>
+      <p>A smooth storefront experience with product discovery, cart, and checkout — designed mobile-first so buying feels effortless on any device.</p>
+      <p><sub>React • REST API • Cart &amp; checkout flow</sub></p>
+      <p><a href="https://github.com/christianokabanga-del?tab=repositories"><b>View on GitHub ↗</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧾 Point of Sale (POS) System</h3>
+      <p>A fast, no-fuss checkout system for small businesses — products, orders, and receipts designed for speed at the counter.</p>
+      <p><sub>Web app • APIs • Database</sub></p>
+      <p><a href="https://github.com/christianokabanga-del?tab=repositories"><b>View on GitHub ↗</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎵 Music Visualizer</h3>
+      <p>Sound turned into motion — real-time visuals that dance to rhythm and frequency, rendered live in the browser.</p>
+      <p><sub>JavaScript • Web Audio API • Canvas</sub></p>
+      <p><a href="https://github.com/christianokabanga-del?tab=repositories"><b>View on GitHub ↗</b></a></p>
+    </td>
+  </tr>
+</table>
+
+<h3>🚀 Live &amp; Shipped</h3>
+
 <table>
   <tr>
     <th align="left">Project</th>
     <th align="left">What it is</th>
-    <th align="left">Stack</th>
-    <th align="left">Links</th>
+    <th align="left">Try it</th>
   </tr>
   <tr>
     <td>⏱️ <b>TickTock</b></td>
-    <td>A clock/timer web app, built and deployed with GitHub Pages.</td>
-    <td>HTML • CSS • JavaScript</td>
+    <td>A responsive digital clock with real-time updates, deployed on GitHub Pages.</td>
     <td><a href="https://christianokabanga-del.github.io/TickTock/">Live demo</a> • <a href="https://github.com/christianokabanga-del/TickTock">Source</a></td>
   </tr>
   <tr>
     <td>📸 <b>React IG Stories Clone</b></td>
-    <td>A responsive recreation of the Instagram Stories experience — client-side persistence, image uploads, and automatic 24-hour expiry.</td>
-    <td>React • JavaScript</td>
+    <td>An Instagram Stories recreation with client-side persistence and automatic 24-hour expiry.</td>
     <td><a href="https://react-ig-stories-clone.vercel.app">Live demo</a> • <a href="https://github.com/christianokabanga-del/react-IG.stories-clone">Source</a></td>
-  </tr>
-  <tr>
-    <td colspan="4" align="center">🔹 More experiments live on <a href="https://github.com/christianokabanga-del?tab=repositories">my GitHub profile</a> — new projects are added as they're completed.</td>
   </tr>
 </table>
 
@@ -128,27 +193,29 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=christianokabanga-del&amp;layout=compact&amp;theme=tokyonight" alt="Most used languages in christianokabanga-del's repositories" width="48%"/>
 </p>
 
-<!--
-  Contribution Snake (optional, animated):
-  1. Enable the "Generate Snake" workflow in this repo's Actions tab
-     (it is currently disabled manually on GitHub, and its token bug is fixed in SNAKE.yml).
-  2. After its first successful run creates the `output` branch, uncomment:
-
 <p align="center">
+  <strong>🐍 Contribution Snake</strong><br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christianokabanga-del/christianokabanga-del/output/github-contribution-grid-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/christianokabanga-del/christianokabanga-del/output/github-contribution-grid-snake.svg" alt="Snake animation eating my GitHub contributions"/>
+    <img src="https://raw.githubusercontent.com/christianokabanga-del/christianokabanga-del/output/github-contribution-grid-snake.svg" alt="Animated snake eating Christiano Kabanga's GitHub contributions"/>
   </picture>
 </p>
--->
 
 <hr/>
 
-<h2 id="connect">🌍 Connect With Me</h2>
+<h2 id="connect">🌍 Let's Connect</h2>
 
 <p align="center">
+  Have an internship, a project idea, or just want to talk tech?
+  My inbox is always open 📬
+</p>
+
+<p align="center">
+  <a href="https://github.com/christianokabanga-del?tab=repositories">
+    <img src="https://img.shields.io/badge/Portfolio-GitHub-22C55E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Christiano Kabanga's project portfolio on GitHub"/>
+  </a>&nbsp;
   <a href="mailto:christianokabanga@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-22C55E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Christiano Kabanga"/>
+    <img src="https://img.shields.io/badge/Email-Contact-0EA5E9?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Christiano Kabanga"/>
   </a>&nbsp;
   <a href="https://www.linkedin.com/in/christiano-kabanga-711b11358/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Christiano Kabanga on LinkedIn"/>
@@ -161,8 +228,7 @@
 <p align="center">
   <a href="https://www.instagram.com/chrxz.tyano/">Instagram</a> •
   <a href="https://www.tiktok.com/@m_chrxz3">TikTok</a> •
-  <a href="https://www.facebook.com/chrxz.tyano3516/">Facebook</a> •
-  <a href="https://github.com/christianokabanga-del?tab=repositories">All repositories</a>
+  <a href="https://www.facebook.com/chrxz.tyano3516/">Facebook</a>
 </p>
 
 <p align="center">
@@ -171,7 +237,8 @@
 
 <p align="center">
   <a href="#about">About</a> •
-  <a href="#tech">Tech Stack</a> •
+  <a href="#bring">What I Bring</a> •
+  <a href="#skills">Skills</a> •
   <a href="#projects">Projects</a> •
   <a href="#profile-analytics">GitHub Stats</a> •
   <a href="#connect">Connect</a>
@@ -181,4 +248,4 @@
   <img src="assets/wave.svg" alt="" width="100%"/>
 </p>
 
-<p align="center"><strong>⭐ Open to internships, mentorship, and collaboration — let's build something useful.</strong></p>
+<p align="center"><strong>⭐ Thanks for stopping by — open to internships, mentorship, and collaboration. Let's build something useful!</strong></p>
