@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/christianokabanga-del?tab=repositories">
-    <img src="https://img.shields.io/badge/Portfolio-View%20my%20work-22C55E?style=for-the-badge" alt="View Christiano Kabanga's portfolio on GitHub"/>
+  <a href="https://christianokabanga-del.github.io/Web_Demo2/">
+    <img src="https://img.shields.io/badge/Portfolio-View%20my%20work-22C55E?style=for-the-badge" alt="View Christiano Kabanga's live portfolio website"/>
   </a>&nbsp;
   <a href="#projects">
     <img src="https://img.shields.io/badge/Featured%20Projects-See%20below-8B5CF6?style=for-the-badge" alt="Jump to featured projects"/>
@@ -102,7 +102,7 @@
   </tr>
   <tr>
     <td>🔨 <b>Building</b></td>
-    <td>Deployed web apps — a real-time clock and a React Stories experience (see <a href="#projects">Live &amp; Shipped</a>)</td>
+    <td>Deployed web apps — TickTock, a React Stories clone, my portfolio site, and the full-stack ChatBot.Me (see <a href="#projects">Featured Projects</a>)</td>
   </tr>
   <tr>
     <td>🌱 <b>Learning</b></td>
@@ -164,61 +164,64 @@
 
 <h2 id="projects">📂 Featured Projects</h2>
 
-<p align="center">A few things I love building — practical apps people use every day, with a clean UI on top.</p>
+<p align="center">My actual projects from GitHub — built, live, and open for you to explore.</p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p align="center"><img src="assets/project-money.svg" alt="Animated preview of the Money Tracker app showing balance, income and expense bars, and a spending trend" width="100%"/></p>
-      <h3>💸 Money Tracker</h3>
-      <p>A friendly personal-finance app for tracking income, expenses, and spending habits at a glance — clear summaries and trends instead of spreadsheet stress.</p>
-      <p><sub>React • APIs • Database</sub></p>
-      <p><a href="https://github.com/christianokabanga-del?tab=repositories"><b>View on GitHub ↗</b></a></p>
+      <p align="center"><img src="assets/project-chat.svg" alt="Animated preview of ChatBot.Me showing a real-time messaging conversation" width="100%"/></p>
+      <h3>💬 ChatBot.Me</h3>
+      <p><sub><code>christianokabanga-del/ChatBot.Me</code></sub></p>
+      <p>A full-stack, real-time messaging platform with authentication, conversations &amp; groups, media uploads, and notifications — TypeScript throughout, with Jest tests, Docker, and CI.</p>
+      <p><sub>TypeScript • React • Vite • Express • Socket.IO • MongoDB (Mongoose) • Redis • JWT</sub></p>
+      <p><a href="https://github.com/christianokabanga-del/ChatBot.Me"><b>Source code ↗</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <p align="center"><img src="assets/project-ecommerce.svg" alt="Animated preview of the e-commerce website showing a product grid and cart" width="100%"/></p>
-      <h3>🛒 E-Commerce Website</h3>
-      <p>A smooth storefront experience with product discovery, cart, and checkout — designed mobile-first so buying feels effortless on any device.</p>
-      <p><sub>React • REST API • Cart &amp; checkout flow</sub></p>
-      <p><a href="https://github.com/christianokabanga-del?tab=repositories"><b>View on GitHub ↗</b></a></p>
+      <p align="center"><img src="assets/project-stories.svg" alt="Animated preview of the React IG Stories Clone showing a phone with story progress bars" width="100%"/></p>
+      <h3>📸 React IG Stories Clone</h3>
+      <p><sub><code>christianokabanga-del/react-IG.stories-clone</code></sub></p>
+      <p>A responsive recreation of the Instagram Stories experience — client-side persistence, Base64 image processing, and automatic 24-hour expiry.</p>
+      <p><sub>React • Vite • Framer Motion • JavaScript</sub></p>
+      <p><a href="https://react-ig-stories-clone.vercel.app"><b>Live demo ↗</b></a> • <a href="https://github.com/christianokabanga-del/react-IG.stories-clone"><b>Source ↗</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p align="center"><img src="assets/project-pos.svg" alt="Animated preview of the point of sale system showing checkout items, total, and a receipt" width="100%"/></p>
-      <p align="center"><img src="assets/project-pos.svg" alt="Animated preview of the point of sale system showing checkout items, total, and a receipt" width="100%"/></p>
-      <h3>🧾 Point of Sale (POS) System</h3>
-      <p>A fast, no-fuss checkout system for small businesses — products, orders, and receipts designed for speed at the counter.</p>
-      <p><sub>Web app • APIs • Database</sub></p>
-      <p><a href="https://github.com/christianokabanga-del?tab=repositories"><b>View on GitHub ↗</b></a></p>
+      <p align="center"><img src="assets/project-clock.svg" alt="Animated preview of TickTock showing a digital clock with a progress ring" width="100%"/></p>
+      <h3>⏱️ TickTock</h3>
+      <p><sub><code>christianokabanga-del/TickTock</code></sub></p>
+      <p>A responsive digital clock/timer web app with real-time updates — built and deployed with GitHub Pages.</p>
+      <p><sub>HTML • CSS • JavaScript</sub></p>
+      <p><a href="https://christianokabanga-del.github.io/TickTock/"><b>Live demo ↗</b></a> • <a href="https://github.com/christianokabanga-del/TickTock"><b>Source ↗</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <p align="center"><img src="assets/project-music.svg" alt="Animated preview of the music visualizer with a spinning vinyl record and moving equalizer bars" width="100%"/></p>
-      <h3>🎵 Music Visualizer</h3>
-      <p>Sound turned into motion — real-time visuals that dance to rhythm and frequency, rendered live in the browser.</p>
-      <p><sub>JavaScript • Web Audio API • Canvas</sub></p>
-      <p><a href="https://github.com/christianokabanga-del?tab=repositories"><b>View on GitHub ↗</b></a></p>
+      <p align="center"><img src="assets/project-portfolio.svg" alt="Animated preview of the personal portfolio website built in the Web_Demo2 repository" width="100%"/></p>
+      <h3>🌐 Personal Portfolio Website</h3>
+      <p><sub><code>christianokabanga-del/Web_Demo2</code></sub></p>
+      <p>My personal portfolio site — a responsive HTML, CSS, and JavaScript website showcasing my skills and projects as a Computer Science student.</p>
+      <p><sub>HTML • CSS • JavaScript • GitHub Pages</sub></p>
+      <p><a href="https://christianokabanga-del.github.io/Web_Demo2/"><b>Live portfolio ↗</b></a> • <a href="https://github.com/christianokabanga-del/Web_Demo2"><b>Source ↗</b></a></p>
     </td>
   </tr>
 </table>
 
-<h3>🚀 Live &amp; Shipped</h3>
+<h3>🔗 Also on my GitHub</h3>
 
 <table>
   <tr>
-    <th align="left">Project</th>
+    <th align="left">Repository</th>
     <th align="left">What it is</th>
-    <th align="left">Try it</th>
+    <th align="left">Link</th>
   </tr>
   <tr>
-    <td>⏱️ <b>TickTock</b></td>
-    <td>A responsive digital clock with real-time updates, deployed on GitHub Pages.</td>
-    <td><a href="https://christianokabanga-del.github.io/TickTock/">Live demo</a> • <a href="https://github.com/christianokabanga-del/TickTock">Source</a></td>
+    <td><b>Web_Demo1</b></td>
+    <td>An early personal-portfolio demo repository.</td>
+    <td><a href="https://github.com/christianokabanga-del/Web_Demo1">Source</a></td>
   </tr>
   <tr>
-    <td>📸 <b>React IG Stories Clone</b></td>
-    <td>An Instagram Stories recreation with client-side persistence and automatic 24-hour expiry.</td>
-    <td><a href="https://react-ig-stories-clone.vercel.app">Live demo</a> • <a href="https://github.com/christianokabanga-del/react-IG.stories-clone">Source</a></td>
+    <td><b>christianokabanga-del</b></td>
+    <td>This very profile — README, animated assets, and the contribution-snake workflow.</td>
+    <td><a href="https://github.com/christianokabanga-del/christianokabanga-del">Source</a></td>
   </tr>
 </table>
 
@@ -270,8 +273,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/christianokabanga-del?tab=repositories">
-    <img src="https://img.shields.io/badge/Portfolio-GitHub-22C55E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Christiano Kabanga's project portfolio on GitHub"/>
+  <a href="https://christianokabanga-del.github.io/Web_Demo2/">
+    <img src="https://img.shields.io/badge/Portfolio-Live%20Website-22C55E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Christiano Kabanga's live portfolio website"/>
   </a>&nbsp;
   <a href="mailto:christianokabanga@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-0EA5E9?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Christiano Kabanga"/>
