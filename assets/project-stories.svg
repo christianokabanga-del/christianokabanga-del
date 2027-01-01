@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="React IG Stories Clone preview showing a phone with story rings and progress bars">
+  <title>React IG Stories Clone preview</title>
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/><stop offset="0.5" stop-color="#ec4899"/><stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#500724"/><stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="300" fill="url(#bg)"/>
+  <rect x="218" y="24" width="204" height="252" rx="34" fill="#030712" stroke="#374151" stroke-width="3"/>
+  <rect x="232" y="52" width="176" height="150" rx="16" fill="#1f2937"/>
+  <rect x="246" y="68" width="52" height="6" rx="3" fill="#ec4899"><animate attributeName="width" values="10;52;52" keyTimes="0;0.5;1" dur="4s" repeatCount="indefinite"/></rect>
+  <rect x="304" y="68" width="52" height="6" rx="3" fill="#4b5563"/>
+  <rect x="362" y="68" width="32" height="6" rx="3" fill="#4b5563"/>
+  <circle cx="320" cy="140" r="34" fill="#374151"/>
+  <circle cx="320" cy="140" r="27" fill="#ec4899" opacity="0.75"><animate attributeName="opacity" values="0.75;0.45;0.75" dur="3s" repeatCount="indefinite"/></circle>
+  <text x="320" y="230" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#f9fafb">React IG Stories</text>
+  <text x="320" y="252" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#9ca3af">24-hour stories • React</text>
+</svg>
