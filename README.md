@@ -26,10 +26,16 @@
 
 <p align="center">
   <a href="#about">About</a> •
+  <a href="#dashboard">Dashboard</a> •
   <a href="#skills">Skills</a> •
   <a href="#projects">Projects</a> •
+  <a href="#journey">Journey</a> •
   <a href="#profile-analytics">GitHub Stats</a> •
   <a href="#connect">Connect</a>
+</p>
+
+<p align="center">
+  <img src="assets/terminal.svg" alt="Animated terminal: Christiano Kabanga, Computer Science student and aspiring full-stack developer, focused on full-stack, cloud, DevOps and AI/ML, open to internships" width="100%"/>
 </p>
 
 <hr/>
@@ -78,6 +84,33 @@
       <p>Clean, accessible, mobile-friendly interfaces — because the best features are the ones people actually enjoy using.</p>
       <p><sub><b>Toolbox:</b> HTML • CSS • React • VS Code</sub></p>
     </td>
+  </tr>
+</table>
+
+<hr/>
+
+<h2 id="dashboard">📊 Developer Dashboard</h2>
+
+<p align="center">
+  <img src="assets/dashboard.svg" alt="Developer dashboard showing current focus: Frontend and UI (building), Backend and APIs (learning), Cloud and DevOps (exploring); status open to internships, based in Kenya working remotely, currently learning backend, cloud and ML basics" width="100%"/>
+</p>
+
+<table>
+  <tr>
+    <th align="left">Right now</th>
+    <th align="left">Details</th>
+  </tr>
+  <tr>
+    <td>🔨 <b>Building</b></td>
+    <td>Deployed web apps — a real-time clock and a React Stories experience (see <a href="#projects">Live &amp; Shipped</a>)</td>
+  </tr>
+  <tr>
+    <td>🌱 <b>Learning</b></td>
+    <td>Backend APIs &amp; databases, cloud/DevOps basics, and ML foundations with Python</td>
+  </tr>
+  <tr>
+    <td>🎯 <b>Seeking</b></td>
+    <td>Internships, mentorship, and open-source collaboration — remote friendly</td>
   </tr>
 </table>
 
@@ -136,12 +169,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <p align="center"><img src="assets/project-money.svg" alt="Animated preview of the Money Tracker app showing balance, income and expense bars, and a spending trend" width="100%"/></p>
       <h3>💸 Money Tracker</h3>
       <p>A friendly personal-finance app for tracking income, expenses, and spending habits at a glance — clear summaries and trends instead of spreadsheet stress.</p>
       <p><sub>React • APIs • Database</sub></p>
       <p><a href="https://github.com/christianokabanga-del?tab=repositories"><b>View on GitHub ↗</b></a></p>
     </td>
     <td width="50%" valign="top">
+      <p align="center"><img src="assets/project-ecommerce.svg" alt="Animated preview of the e-commerce website showing a product grid and cart" width="100%"/></p>
       <h3>🛒 E-Commerce Website</h3>
       <p>A smooth storefront experience with product discovery, cart, and checkout — designed mobile-first so buying feels effortless on any device.</p>
       <p><sub>React • REST API • Cart &amp; checkout flow</sub></p>
@@ -150,12 +185,15 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <p align="center"><img src="assets/project-pos.svg" alt="Animated preview of the point of sale system showing checkout items, total, and a receipt" width="100%"/></p>
+      <p align="center"><img src="assets/project-pos.svg" alt="Animated preview of the point of sale system showing checkout items, total, and a receipt" width="100%"/></p>
       <h3>🧾 Point of Sale (POS) System</h3>
       <p>A fast, no-fuss checkout system for small businesses — products, orders, and receipts designed for speed at the counter.</p>
       <p><sub>Web app • APIs • Database</sub></p>
       <p><a href="https://github.com/christianokabanga-del?tab=repositories"><b>View on GitHub ↗</b></a></p>
     </td>
     <td width="50%" valign="top">
+      <p align="center"><img src="assets/project-music.svg" alt="Animated preview of the music visualizer with a spinning vinyl record and moving equalizer bars" width="100%"/></p>
       <h3>🎵 Music Visualizer</h3>
       <p>Sound turned into motion — real-time visuals that dance to rhythm and frequency, rendered live in the browser.</p>
       <p><sub>JavaScript • Web Audio API • Canvas</sub></p>
@@ -186,11 +224,32 @@
 
 <hr/>
 
-<h2 id="profile-analytics">📊 GitHub Stats</h2>
+<h2 id="journey">🗺️ Learning Journey</h2>
+
+<p align="center">
+  <img src="assets/roadmap.svg" alt="Learning journey timeline: foundations and frontend completed, backend and APIs in progress, then cloud and DevOps, AI and machine learning, with an internship as the goal" width="100%"/>
+</p>
+
+<p align="center">
+  Completed the foundations and frontend — now going deeper on backend APIs, then cloud/DevOps and AI/ML,
+  on the way to a first internship.
+</p>
+
+<hr/>
+
+<h2 id="profile-analytics">📈 GitHub Activity</h2>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=christianokabanga-del&amp;show_icons=true&amp;theme=tokyonight" alt="GitHub stats for christianokabanga-del" width="48%"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=christianokabanga-del&amp;layout=compact&amp;theme=tokyonight" alt="Most used languages in christianokabanga-del's repositories" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=christianokabanga-del&amp;theme=tokyonight" alt="GitHub contribution streak for christianokabanga-del" width="62%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=christianokabanga-del&amp;theme=tokyo-night" alt="GitHub contribution activity graph for christianokabanga-del over the last year" width="100%"/>
 </p>
 
 <p align="center">
@@ -237,10 +296,11 @@
 
 <p align="center">
   <a href="#about">About</a> •
-  <a href="#bring">What I Bring</a> •
+  <a href="#dashboard">Dashboard</a> •
   <a href="#skills">Skills</a> •
   <a href="#projects">Projects</a> •
-  <a href="#profile-analytics">GitHub Stats</a> •
+  <a href="#journey">Journey</a> •
+  <a href="#profile-analytics">GitHub Activity</a> •
   <a href="#connect">Connect</a>
 </p>
 
