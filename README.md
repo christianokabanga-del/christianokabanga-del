@@ -128,19 +128,13 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=christianokabanga-del&amp;layout=compact&amp;theme=tokyonight" alt="Most used languages in christianokabanga-del's repositories" width="48%"/>
 </p>
 
-<!--
-  Contribution Snake (optional, animated):
-  1. Enable the "Generate Snake" workflow in this repo's Actions tab
-     (it is currently disabled manually on GitHub, and its token bug is fixed in SNAKE.yml).
-  2. After its first successful run creates the `output` branch, uncomment:
-
 <p align="center">
+  <strong>🐍 Contribution Snake</strong><br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christianokabanga-del/christianokabanga-del/output/github-contribution-grid-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/christianokabanga-del/christianokabanga-del/output/github-contribution-grid-snake.svg" alt="Snake animation eating my GitHub contributions"/>
+    <img src="https://raw.githubusercontent.com/christianokabanga-del/christianokabanga-del/output/github-contribution-grid-snake.svg" alt="Animated snake eating Christiano Kabanga's GitHub contributions"/>
   </picture>
 </p>
--->
 
 <hr/>
 
