@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Christiano Kabanga — Computer Science Student and Aspiring Software Developer">
-  <title>Christiano Kabanga — Computer Science Student and Aspiring Software Developer</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Christiano Kabanga — Computer Science Student and Aspiring Full-Stack Developer">
+  <title>Christiano Kabanga — Computer Science Student and Aspiring Full-Stack Developer</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0284c7">
@@ -37,7 +37,7 @@
   </path>
 
   <text x="500" y="96" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="52" font-weight="800" fill="#ffffff">👋 Hi, I'm Christiano Kabanga</text>
-  <text x="500" y="140" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="23" fill="#ecfdf5">Computer Science Student  •  Aspiring Software Developer</text>
+  <text x="500" y="140" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="23" fill="#ecfdf5">Aspiring Full-Stack Developer  •  Cloud &amp; AI Explorer</text>
 
   <rect x="262" y="160" width="476" height="32" rx="16" fill="#000000" opacity="0.20"/>
   <text x="500" y="182" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff">Based in Kenya  •  Open to Internships &amp; Collaboration</text>

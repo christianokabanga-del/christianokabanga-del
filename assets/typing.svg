@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 52" width="720" height="52" role="img" aria-label="Computer Science Student, Aspiring Software Engineer, Web Developer and Machine Learning Enthusiast">
-  <title>Computer Science Student • Aspiring Software Engineer • Web Developer • Machine Learning Enthusiast</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 52" width="720" height="52" role="img" aria-label="Computer Science Student, Building Full-Stack Web Apps, Exploring Cloud DevOps and AI, Open to Internships and Collaboration">
+  <title>Computer Science Student • Building Full-Stack Web Apps • Exploring Cloud, DevOps &amp; AI • Open to Internships &amp; Collaboration</title>
   <text x="360" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#16a34a">Computer Science Student
     <animate attributeName="opacity" values="1;0" keyTimes="0;0.25" calcMode="discrete" dur="12s" repeatCount="indefinite"/>
   </text>
-  <text x="360" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#16a34a">Aspiring Software Engineer
+  <text x="360" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#16a34a">Building Full-Stack Web Apps
     <animate attributeName="opacity" values="1;0" keyTimes="0;0.25" calcMode="discrete" dur="12s" begin="-9s" repeatCount="indefinite"/>
   </text>
-  <text x="360" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#16a34a">Web Developer × ML Enthusiast
+  <text x="360" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#16a34a">Exploring Cloud, DevOps &amp; AI
     <animate attributeName="opacity" values="1;0" keyTimes="0;0.25" calcMode="discrete" dur="12s" begin="-6s" repeatCount="indefinite"/>
   </text>
   <text x="360" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#16a34a">Open to Internships &amp; Collaboration
