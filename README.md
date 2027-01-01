@@ -263,7 +263,7 @@
   </tr>
   <tr>
     <td><b>christianokabanga-del</b></td>
-    <td>This very profile — README and animated assets.</td>
+    <td>This very profile — README, animated assets, and the contribution-snake workflow.</td>
     <td><a href="https://github.com/christianokabanga-del/christianokabanga-del">Source</a></td>
   </tr>
 </table>
@@ -296,6 +296,14 @@
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=christianokabanga-del&amp;theme=tokyo-night" alt="GitHub contribution activity graph for christianokabanga-del over the last year" width="100%"/>
+</p>
+
+<p align="center">
+  <strong>🐍 Contribution Snake</strong><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/christianokabanga-del/christianokabanga-del/output/github-contribution-grid-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/christianokabanga-del/christianokabanga-del/output/github-contribution-grid-snake.svg" alt="Animated snake eating Christiano Kabanga's GitHub contributions"/>
+  </picture>
 </p>
 
 <hr/>
